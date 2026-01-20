@@ -1,0 +1,46 @@
+header div.container, nav ul, body > div.container{
+    display: flex;
+}
+header{
+    background-color: rgb(153, 177, 153);
+}
+footer{
+    background-color: rgb(112, 112, 112);
+}
+.container{
+    width: 920px;
+    margin-top:0;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+header nav a{
+   color: rgb(1, 41, 6);
+}
+header nav ul li{
+    padding: 25px;
+    background-color: wheat;
+
+}
+header img.logo{
+    width: 400px;
+}
+footer nav a{
+    color: white;
+}
+header,footer{
+    padding: 20px 0 20px 0;
+}
+nav ul li, aside ul li{
+    list-style-type: none;
+}
+nav > ul, aside ul{
+    padding: 0;
+    margin: 0;
+}
+header nav, div.container main, nav ul li{
+    margin: 25px;
+}
+
+

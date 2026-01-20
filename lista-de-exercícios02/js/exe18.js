@@ -1,0 +1,1 @@
+document.getElementById("resto").value = 5%2;

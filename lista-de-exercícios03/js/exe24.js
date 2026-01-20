@@ -1,0 +1,5 @@
+
+    document.getElementById("resultado").innerHTML = "Repetição <br> Repetição";
+ 
+
+

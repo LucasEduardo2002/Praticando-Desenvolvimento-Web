@@ -1,0 +1,43 @@
+@charset "UTF-8";
+
+p{
+    text-align: justify;
+    text-indent: 50px;
+}
+body{
+    background-color: rgb(196, 197, 115);
+    color: rgba(139, 0, 0, 0.815);
+}
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+
+figure.foto-legenda{
+    width: 600px;
+    height: 500px;
+    border: 8px solid #ffffff;
+    box-shadow: 1px 1px 4px black;
+    position: relative;
+}
+figure.foto-legenda img{
+    width: 100%;
+    height: 100%;  
+}
+figure.foto-legenda figcaption{
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 0px;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, 0.336);
+    box-sizing: border-box;
+    transition: opacity 1s;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+figure.foto-legenda:hover figcaption{
+    opacity: 1;
+}

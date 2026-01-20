@@ -1,0 +1,113 @@
+/**
+GERAL
+*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,400;1,400&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2em;
+    text-align: justify;
+    text-justify: auto;
+}
+
+header, main, footer {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* figure e img */
+figure {
+    margin: auto auto;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* outros */
+
+a {
+    color: #22509b;
+}
+
+em {
+    font-style: italic;
+    color: #3369ce;
+}
+
+mark {
+    background-color: #83eaee;
+}
+
+strong {
+    font-style: normal;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+}
+li::before {
+    content: "\2022";
+    color: #5e5bd6;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+}
+
+/** Tabelas **/
+
+table {
+    border: 3px solid #000;
+    border-collapse: collapse;
+    margin: auto auto;
+}
+
+th,td {
+    border: 1px solid #000;
+    padding: 0.5rem;
+}
+
+tbody>tr:nth-child(even) {
+    background-color: #5795be;
+}
+
+tbody>tr:nth-child(odd) {
+    background-color: #76a2c0;
+}
+
+/** figure **/
+
+figure > figcaption > em {
+    font-weight: bold;
+    font-style: normal;
+}
+
+/**
+CABEÇALHO
+*/
+
+/**
+CONTEÚDO
+*/
+
+main {
+    padding: 1rem;
+}
+
+/**
+RODAPÉ
+*/
+
+footer {
+    background-color: #aaaaaa;
+    padding: 0.5rem;
+}
+
+footer > a {
+    margin-left: 0.3rem;
+}
